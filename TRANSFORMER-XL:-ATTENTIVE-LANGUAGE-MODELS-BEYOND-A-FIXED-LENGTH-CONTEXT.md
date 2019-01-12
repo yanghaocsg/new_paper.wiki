@@ -63,3 +63,26 @@ addition, we devise a metric called Relative Effective Context Length (RECL) tha
 a fair comparison of the gains brought by increasing the context lengths for different models. In
 this setting, Transformer-XL learns a RECL of 900 words on WikiText-103, while the numbers for
 recurrent networks and Transformer are only 500 and 128.
+
+# 2 RELATED WORK
+
+In the last few years, the field of language modeling has witnessed many significant advances, including but not limited to devising novel architectures to better encode the context (Bengio et al.,
+2003; Mikolov et al., 2010; Zilly et al., 2016; Krause et al., 2016; Grave et al., 2016b; Dauphin et al.,
+2016; Chung et al., 2016; Merity et al., 2016; Kalchbrenner et al., 2016; Al-Rfou et al., 2018), improving regularization and optimization algorithms Zaremba et al. (2014); Inan et al. (2016); Press
+& Wolf (2016); Merity et al. (2017); Gal & Ghahramani (2016), speeding up the Softmax computation (Morin & Bengio, 2005; Kuchaiev & Ginsburg, 2017; Grave et al., 2016a; Jozefowicz et al.,
+2016), and enriching the output distribution family (Yang et al., 2017; Kanai et al., 2018).
+To capture the long-range context in language modeling, a line of work directly feeds a representation of the wider context into the network as an additional input. Existing works range from ones
+where context representations are manually defined (Mikolov & Zweig, 2012; Ji et al., 2015; Wang
+& Cho, 2015) to others that rely on document-level topics learned from data (Dieng et al., 2016;
+Wang et al., 2017).
+
+More broadly, in generic sequence modeling, how to capture long-term dependency has been a longstanding research problem. From this perspective, since the ubiquitous adaption of LSTM, many efforts have been spent on relieving the vanishing gradient problem, including better initialization (Le
+et al., 2015), additional loss signal (Trinh et al., 2018), augmented memory structure (Ke et al.,
+2018) and others that modify the internal architecture of RNNs to ease the optimization Mikolov
+et al. (2014); Koutnik et al. (2014); Wu et al. (2016); Li et al. (2018). Different from them, our
+work is based on the Transformer architecture and shows that language modeling as a real-world
+task benefits from the ability to learn longer-term dependency
+
+# 3 MODEL
+
+
